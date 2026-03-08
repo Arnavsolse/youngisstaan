@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Youngisstan Studio — Book a free studio consultation, enquire about courses, or book a professional recording session in Thane/Mumbai." />
+  <title>Contact | Youngisstan Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .contact-full { background:var(--bg-2); padding:100px 0; }
+    .contact-page-grid {
+      display:grid;
+      grid-template-columns:1fr 1.2fr;
+      gap:48px;
+      align-items:start;
+    }
+    @media(max-width:768px){ .contact-page-grid{grid-template-columns:1fr;} }
+
+    .contact-left h2 { margin-bottom:16px; }
+    .contact-left p { margin-bottom:32px; }
+
+    .hours-table {
+      background:var(--bg-card);
+      border:1px solid var(--border);
+      border-radius:var(--radius-card);
+      overflow:hidden;
+      margin-top:24px;
+    }
+    .hours-row {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:14px 20px;
+      border-bottom:1px solid var(--border);
+      font-size:0.88rem;
+    }
+    .hours-row:last-child { border-bottom:none; }
+    .hours-day { color:var(--text-muted); }
+    .hours-time { color:var(--primary); font-weight:600; }
+    .hours-closed { color:var(--text-muted); font-style:italic; }
+
+    .about-mentor {
+      background:var(--bg-card);
+      border:1px solid var(--border);
+      border-radius:var(--radius-card);
+      padding:28px;
+      margin-top:24px;
+      display:flex;
+      gap:20px;
+      align-items:flex-start;
+    }
+    .mentor-avatar {
+      width:64px;height:64px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family:'Bebas Neue',sans-serif;
+      font-size:1.4rem;
+      color:#fff;
+      flex-shrink:0;
+    }
+    .mentor-name { font-weight:700; margin-bottom:4px; }
+    .mentor-role { font-size:0.8rem; color:var(--primary); margin-bottom:8px; }
+    .mentor-bio { font-size:0.85rem; color:var(--text-muted); line-height:1.6; }
+
+    .map-full {
+      border-radius:var(--radius-card);
+      overflow:hidden;
+      border:1px solid var(--border);
+      height:300px;
+      margin-top:24px;
+    }
+    .map-full iframe {
+      width:100%;
+      height:100%;
+      border:none;
+      filter:invert(0.9) hue-rotate(180deg) saturate(0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">YS</div>
+        <div class="logo-text">YOUNGISSTAN<br><span>STUDIO</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="studio.html">Studio Services</a></li>
+        <li><a href="placement.html">Placement</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="https://wa.me/919XXXXXXXXX" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp</a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="mobile-menu">
+    <a href="academy.html">Academy</a>
+    <a href="studio.html">Studio Services</a>
+    <a href="placement.html">Placement</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="fade-up">
+          <span class="section-label">Get In Touch</span>
+          <h1>LET'S BUILD YOUR<br /><span style="color:var(--primary)">CREATIVE FUTURE</span></h1>
+          <p>Book a free studio consultation. No pressure. Just a real conversation about your career.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-full">
+      <div class="container">
+        <div class="contact-page-grid">
+
+          <!-- Left -->
+          <div class="contact-left fade-up">
+            <span class="section-label">About The Studio</span>
+            <h2>MEET YOUR<br /><span style="color:var(--primary)">MENTOR</span></h2>
+            <p>Before you enroll, we believe you should know exactly who you'll be learning from. Youngisstan Studio is built on real-world experience, not textbooks.</p>
+
+            <div class="about-mentor">
+              <div class="mentor-avatar">YB</div>
+              <div>
+                <div class="mentor-name">Yogesh Bhidde</div>
+                <div class="mentor-role">Founder & Lead Sound Engineer</div>
+                <p class="mentor-bio">Working sound engineer with credits across Bollywood film dubbing, web series mixing, and live event production. Founded Youngisstan Studio to create a training ground where students learn on real projects — not simulations.</p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="hours-table">
+              <div class="hours-row">
+                <span class="hours-day">Monday – Friday</span>
+                <span class="hours-time">10:00 AM – 7:00 PM</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Saturday</span>
+                <span class="hours-time">10:00 AM – 5:00 PM</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Sunday</span>
+                <span class="hours-closed">By Appointment Only</span>
+              </div>
+            </div>
+
+            <!-- Contact cards -->
+            <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">
+              <a href="tel:+919XXXXXXXXX" class="contact-info-card" style="cursor:pointer;display:flex;">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <span class="contact-label">Call Direct</span>
+                  <span class="contact-value">+91 9X XXXX XXXX</span>
+                </div>
+              </a>
+              <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20want%20to%20enquire%20about%20Youngisstan%20Studio." target="_blank" rel="noopener noreferrer" class="contact-info-card" style="cursor:pointer;display:flex;">
+                <div class="contact-icon" style="background:rgba(37,211,102,0.1);border-color:rgba(37,211,102,0.2);">
+                  <i class="fab fa-whatsapp" style="color:#25D366;"></i>
+                </div>
+                <div>
+                  <span class="contact-label">WhatsApp</span>
+                  <span class="contact-value">Instant Reply · Click to Chat</span>
+                </div>
+              </a>
+              <div class="contact-info-card">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <span class="contact-label">Studio Location</span>
+                  <span class="contact-value">Thane / Mumbai, Maharashtra</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-full">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1160989!2d72.74109!3d19.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b0be1a000001%3A0xfff8c8e78d4d1eff!2sThane%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000"
+                title="Youngisstan Studio Location"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-card fade-up" style="position:sticky;top:100px;">
+            <h3 style="margin-bottom:8px;">Send an Enquiry</h3>
+            <p style="margin-bottom:28px;font-size:0.9rem;">We'll get back to you within 24 hours. Or WhatsApp us for an instant response.</p>
+
+            <form id="contactForm" novalidate action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <input type="hidden" name="_subject" value="Enquiry from Youngisstan Studio Website" />
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" />
+
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+              </div>
+
+              <div class="form-group">
+                <label for="course">I'm Interested In</label>
+                <select id="course" name="course">
+                  <option value="">Select an option...</option>
+                  <option value="Sound Engineering">Sound Engineering (1-Year Course)</option>
+                  <option value="Visual Arts">Visual Arts & Editing (1-Year Course)</option>
+                  <option value="Both Courses">Both Courses</option>
+                  <option value="Recording Session">Professional Recording Session</option>
+                  <option value="Film Dubbing">Film Dubbing</option>
+                  <option value="Web Series Mixing">Web Series / OTT Mixing</option>
+                  <option value="Visit Studio">Free Studio Visit / Consultation</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell Us About Your Goals</label>
+                <textarea id="message" name="message" placeholder="E.g. I'm a music enthusiast looking to break into audio post-production for films…" rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;padding:16px;">
+                <i class="fas fa-paper-plane"></i>
+                Send Enquiry
+              </button>
+
+              <div style="display:flex;align-items:center;gap:12px;margin-top:20px;">
+                <div style="flex:1;height:1px;background:var(--border);"></div>
+                <span style="font-size:0.78rem;color:var(--text-muted);white-space:nowrap;">Or reach us instantly</span>
+                <div style="flex:1;height:1px;background:var(--border);"></div>
+              </div>
+
+              <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Sound%20Engineering%20course." target="_blank" rel="noopener noreferrer" class="btn" style="width:100%;justify-content:center;margin-top:16px;background:#25D366;color:#fff;box-shadow:0 4px 24px rgba(37,211,102,0.3);">
+                <i class="fab fa-whatsapp"></i>
+                Chat on WhatsApp
+              </a>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border-top:none;">
+        <span>© 2025 Youngisstan Studio. All rights reserved.</span>
+        <a href="index.html" style="color:var(--primary);">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-sticky">
+    <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20want%20to%20enquire%20about%20Youngisstan%20Studio." target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

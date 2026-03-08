@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional Recording Studio, Film Dubbing, Cartoon Dubbing, Web Series Mixing & Playback Singing in Thane/Mumbai — Youngisstan Studio." />
+  <title>Studio Services | Youngisstan Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .services-detail { background:var(--bg); }
+    .service-detail-card {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:64px;
+      align-items:center;
+      padding:80px 0;
+      border-bottom:1px solid var(--border);
+    }
+    .service-detail-card:last-child { border-bottom:none; }
+    .service-detail-card.reverse { direction:rtl; }
+    .service-detail-card.reverse > * { direction:ltr; }
+    @media(max-width:768px){
+      .service-detail-card,
+      .service-detail-card.reverse {
+        grid-template-columns:1fr;
+        direction:ltr;
+        padding:48px 0;
+      }
+    }
+
+    .service-visual-block {
+      aspect-ratio:4/3;
+      border-radius:16px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:5rem;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .service-text-block h2 { margin-bottom:16px; }
+    .service-text-block p { margin-bottom:24px; }
+
+    .spec-list { display:flex; flex-direction:column; gap:10px; margin-bottom:28px; }
+    .spec-item {
+      display:flex; gap:12px; align-items:flex-start;
+      font-size:0.88rem; color:var(--text-dim);
+    }
+    .spec-item i { color:var(--primary); margin-top:2px; }
+
+    .equipment-section { background:var(--bg-2); padding:80px 0; }
+    .equipment-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+    @media(max-width:768px){ .equipment-grid{grid-template-columns:1fr;} }
+
+    .equipment-card {
+      background:var(--bg-card);
+      border:1px solid var(--border);
+      border-radius:var(--radius-card);
+      padding:24px;
+      text-align:center;
+      transition:var(--transition);
+    }
+    .equipment-card:hover { border-color:rgba(255,138,0,0.3); }
+    .equipment-icon { font-size:2.5rem; margin-bottom:12px; display:block; }
+    .equipment-card h4 { margin-bottom:6px; font-size:1rem; }
+    .equipment-card p { font-size:0.82rem; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">YS</div>
+        <div class="logo-text">YOUNGISSTAN<br><span>STUDIO</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="studio.html">Studio Services</a></li>
+        <li><a href="placement.html">Placement</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-outline">Book Studio</a>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="mobile-menu">
+    <a href="academy.html">Academy</a>
+    <a href="studio.html">Studio Services</a>
+    <a href="placement.html">Placement</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="fade-up">
+          <span class="section-label">Production House</span>
+          <h1>PROFESSIONAL<br /><span style="color:var(--primary)">STUDIO SERVICES</span></h1>
+          <p>Bollywood-grade audio production. Film, OTT, Animation, and Music — all under one roof in Thane/Mumbai.</p>
+          <div style="margin-top:32px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary">Book a Session</a>
+            <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20need%20a%20studio%20session%20at%20Youngisstan." target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+      <div class="container">
+
+        <!-- Recording -->
+        <div class="service-detail-card fade-up" id="recording">
+          <div class="service-visual-block fade-up" style="background:linear-gradient(135deg,#0a0a12,#1a1a2e);">
+            <span>🎤</span>
+          </div>
+          <div class="service-text-block">
+            <span class="section-label">Recording</span>
+            <h2>PROFESSIONAL<br /><span style="color:var(--primary)">RECORDING STUDIO</span></h2>
+            <p>Our acoustically treated live room paired with professional-grade Hawk condenser microphones delivers broadcast-ready audio from the first take. Ideal for vocals, voiceovers, instruments, and ADR.</p>
+            <div class="spec-list">
+              <div class="spec-item"><i class="fas fa-check"></i>Hawk Professional Condenser Microphones</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Acoustically Treated Live Room + Vocal Booth</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Pro Tools HD / Adobe Audition Workstation</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Professional Monitoring (Studio Reference Speakers)</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Same-Day WAV/MP3 File Delivery</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Book Recording Session</a>
+          </div>
+        </div>
+
+        <!-- Film Dubbing -->
+        <div class="service-detail-card reverse fade-up" id="dubbing">
+          <div class="service-visual-block fade-up" style="background:linear-gradient(135deg,#1a0a00,#2d1200);">
+            <span>🎬</span>
+          </div>
+          <div class="service-text-block">
+            <span class="section-label">Film Production</span>
+            <h2>FILM<br /><span style="color:var(--primary)">DUBBING</span></h2>
+            <p>Expert Hindi, Marathi, and regional language dubbing for feature films. Our engineers specialize in lip-sync precision, dialogue continuity, and broadcast-ready final delivery.</p>
+            <div class="spec-list">
+              <div class="spec-item"><i class="fas fa-check"></i>Professional Voice Artists Available</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Frame-Accurate Lip-Sync Monitoring</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Multi-language Capability</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Final Mix + M&E Track Delivery</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Book Dubbing Session</a>
+          </div>
+        </div>
+
+        <!-- Cartoon Dubbing -->
+        <div class="service-detail-card fade-up" id="cartoon">
+          <div class="service-visual-block fade-up" style="background:linear-gradient(135deg,#0a0a0d,#0d1a2e);">
+            <span>🎭</span>
+          </div>
+          <div class="service-text-block">
+            <span class="section-label">Animation</span>
+            <h2>CARTOON<br /><span style="color:var(--primary)">DUBBING</span></h2>
+            <p>Animated character voice synchronization for OTT platforms and broadcast channels. We work with established voice artists who bring your characters to life with authenticity and timing precision.</p>
+            <div class="spec-list">
+              <div class="spec-item"><i class="fas fa-check"></i>Character Voice Matching</div>
+              <div class="spec-item"><i class="fas fa-check"></i>OTT-Ready Loudness Standards (LUFS)</div>
+              <div class="spec-item"><i class="fas fa-check"></i>SFX Integration & Atmosphere Beds</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Stereo & 5.1 Surround Delivery</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Enquire for Animation</a>
+          </div>
+        </div>
+
+        <!-- Web Series Mixing -->
+        <div class="service-detail-card reverse fade-up" id="mixing">
+          <div class="service-visual-block fade-up" style="background:linear-gradient(135deg,#0d0a14,#2d1450);">
+            <span>🎛️</span>
+          </div>
+          <div class="service-text-block">
+            <span class="section-label">OTT & Digital</span>
+            <h2>WEB SERIES<br /><span style="color:var(--primary)">MIXING</span></h2>
+            <p>End-to-end audio post-production for web series on Netflix, Amazon Prime, Hotstar, and YouTube. Dialogue editing, music integration, SFX design, and final mix — delivered to spec.</p>
+            <div class="spec-list">
+              <div class="spec-item"><i class="fas fa-check"></i>Per-Episode or Full-Series Pricing</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Dialogue Cleaning + Noise Reduction</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Music & SFX Layering</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Platform-Specific Delivery (Netflix, Prime specs)</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+          </div>
+        </div>
+
+        <!-- Playback Singing -->
+        <div class="service-detail-card fade-up">
+          <div class="service-visual-block fade-up" style="background:linear-gradient(135deg,#0d0d0e,#2d1a00);">
+            <span>🎵</span>
+          </div>
+          <div class="service-text-block">
+            <span class="section-label">Music</span>
+            <h2>PLAYBACK<br /><span style="color:var(--primary)">SINGING</span></h2>
+            <p>Film, album, and commercial jingle recording with full production. We work with established playback artists and can connect you with the right voice for your project.</p>
+            <div class="spec-list">
+              <div class="spec-item"><i class="fas fa-check"></i>Professional Playback Artists Available</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Full Production: Recording to Mastered Track</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Music Arrangement & Background Score</div>
+              <div class="spec-item"><i class="fas fa-check"></i>Streaming-Ready WAV + MP3 Delivery</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Book Music Session</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Equipment -->
+    <section class="equipment-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label">Equipment</span>
+          <h2>PROFESSIONAL<br /><span style="color:var(--primary)">GRADE GEAR</span></h2>
+        </div>
+        <div class="equipment-grid">
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">🎙️</span>
+            <h4>Hawk Condenser Microphones</h4>
+            <p>Studio-grade large-diaphragm condensers used by Bollywood's top engineers.</p>
+          </div>
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">🖥️</span>
+            <h4>Pro Tools HD / Audition</h4>
+            <p>Industry-standard DAW setup with full plugin suite for mixing and mastering.</p>
+          </div>
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">🔊</span>
+            <h4>Studio Reference Monitors</h4>
+            <p>Flat-response monitoring for accurate, broadcast-safe mixes every time.</p>
+          </div>
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">🏠</span>
+            <h4>Acoustic Treatment</h4>
+            <p>Professionally designed room treatment — absorption panels, bass traps, diffusers.</p>
+          </div>
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">🎚️</span>
+            <h4>Outboard Processing</h4>
+            <p>Hardware compressors, preamps, and EQs for that analog warmth in the digital chain.</p>
+          </div>
+          <div class="equipment-card fade-up">
+            <span class="equipment-icon">📡</span>
+            <h4>High-Speed Transfer</h4>
+            <p>Fiber internet for instant cloud delivery of final files to clients nationwide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border-top:none;">
+        <span>© 2025 Youngisstan Studio. All rights reserved.</span>
+        <a href="index.html" style="color:var(--primary);">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-sticky">
+    <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20need%20a%20studio%20booking%20at%20Youngisstan%20Studio." target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
